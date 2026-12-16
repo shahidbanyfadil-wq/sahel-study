@@ -1,156 +1,28 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#8f68a8">
-<title>سَهِّل | رفيقك الذكي للدراسة</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#8f68a8"><title>سَهِّل | رفيقك الذكي للدراسة</title><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <style>
-:root{--plum:#76518d;--purple:#9878ad;--pink:#e9cfe2;--lav:#f4edf7;--ink:#34283c;--muted:#82768a;--line:#eadfeb;--white:#fff;--bg:#fbf8fc;--green:#4d9274;--shadow:0 12px 35px #59416812}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.app{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.sidebar{background:#fff;border-left:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;padding:4px 10px 26px}.logo{width:46px;height:46px;border-radius:16px;background:linear-gradient(145deg,#b58bc4,#815d9b);display:grid;place-items:center;color:white;font-size:24px;box-shadow:0 7px 18px #9878ad44}.brand h1{font-size:22px;margin:0;color:var(--plum)}.brand small{display:block;color:var(--muted);font-size:11px}.nav{display:grid;gap:7px}.nav button{background:transparent;color:#766b7c;text-align:right;padding:12px 14px;border-radius:13px;display:flex;align-items:center;gap:12px;font-weight:600}.nav button.active,.nav button:hover{background:var(--lav);color:var(--plum)}.nav .ico{font-size:18px;width:22px;text-align:center}.side-note{position:absolute;bottom:20px;right:16px;left:16px;background:#faf4fa;border:1px solid var(--line);padding:14px;border-radius:16px;font-size:12px;color:var(--muted)}.main{padding:28px clamp(16px,4vw,48px);max-width:1400px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:12px}.eyebrow{color:var(--purple);font-size:12px;font-weight:700}.topbar h2{margin:2px 0;font-size:26px}.avatar{background:#efe2f1;color:var(--plum);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-weight:800}.view{display:none}.view.active{display:block}.hero{background:linear-gradient(115deg,#76518d,#a77eb5);border-radius:25px;padding:28px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:var(--shadow);overflow:hidden}.hero h3{font-size:25px;margin:0 0 8px}.hero p{margin:0;color:#f6edf8;max-width:580px;font-size:14px;line-height:1.9}.hero-mark{font-size:76px;opacity:.8}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{padding:11px 17px;border-radius:12px;font-weight:700;transition:.2s}.btn.primary{background:var(--plum);color:white}.btn.light{background:#fff;color:var(--plum)}.btn.ghost{background:var(--lav);color:var(--plum)}.btn:disabled{opacity:.45;cursor:not-allowed}.section-head{display:flex;justify-content:space-between;align-items:center;margin:28px 0 13px}.section-head h3{font-size:18px;margin:0}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 4px 15px #59416808}.feature .symbol{width:43px;height:43px;border-radius:14px;background:var(--lav);display:grid;place-items:center;font-size:21px;margin-bottom:12px}.feature h4{margin:0 0 5px;font-size:15px}.feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}.upload{border:2px dashed #cbb6d3;border-radius:20px;background:#fff;padding:32px;text-align:center}.upload .big{font-size:38px}.upload h3{margin:8px 0}.upload p{color:var(--muted);font-size:13px}.file-meta{display:none;margin-top:15px;background:#f8f2fa;border-radius:13px;padding:13px;text-align:right}.file-meta.show{display:block}.field{display:grid;gap:6px;margin:13px 0}.field label{font-size:13px;font-weight:700}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;background:#fff;color:var(--ink);outline:none}.field textarea{min-height:120px;resize:vertical}.study-layout{display:grid;grid-template-columns:1fr 300px;gap:16px}.content-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;line-height:2}.content-box h3{margin-top:0;color:var(--plum)}.tip{background:#fbf3f8;border-right:4px solid #c18ab6;padding:12px 15px;border-radius:10px;margin:15px 0;font-size:13px}.mindmap{display:grid;gap:12px;text-align:center}.mind-root{background:var(--plum);color:#fff;padding:16px;border-radius:15px;font-weight:800}.branches{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.branch{background:#f7eff8;border:1px solid #e8d8eb;padding:16px;border-radius:14px}.branch b{display:block;color:var(--plum);margin-bottom:5px}.quiz-option{display:block;width:100%;text-align:right;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0;color:var(--ink)}.quiz-option.selected{border-color:var(--purple);background:#f7eff9}.quiz-option.correct{border-color:#70ad8d;background:#eff8f2}.quiz-option.wrong{border-color:#d58a9c;background:#fff1f3}.progress{height:8px;background:#eee5f0;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,#a77eb5,#76518d);width:0}.empty{padding:25px;text-align:center;color:var(--muted)}.footer{text-align:center;color:#a195a8;font-size:11px;margin:35px 0 10px}.mobile-head{display:none}.small{font-size:12px;color:var(--muted)}@media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{position:fixed;z-index:5;top:auto;bottom:0;right:0;left:0;width:100%;height:auto;padding:8px;border-left:0;border-top:1px solid var(--line)}.brand,.side-note{display:none}.nav{display:flex;justify-content:space-around;gap:2px}.nav button{padding:8px 6px;display:grid;justify-items:center;gap:1px;font-size:10px}.nav .ico{font-size:18px}.main{padding:20px 15px 100px}.study-layout{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.hero-mark{font-size:50px}}@media(max-width:520px){.hero{padding:22px}.hero h3{font-size:20px}.hero-mark{display:none}.grid{grid-template-columns:1fr 1fr}.card{padding:14px}.topbar h2{font-size:21px}.branches{grid-template-columns:1fr 1fr}.upload{padding:22px 12px}}
-</style>
-</head>
-<body>
-<div class="app">
-<aside class="sidebar">
-  <div class="brand"><div class="logo">س</div><div><h1>سَهِّل</h1><small>رفيقك الذكي للدراسة</small></div></div>
-  <nav class="nav">
-    <button class="active" data-view="home"><span class="ico">⌂</span>الرئيسية</button>
-    <button data-view="library"><span class="ico">▤</span>مكتبتي</button>
-    <button data-view="lesson"><span class="ico">✎</span>شرح المادة</button>
-    <button data-view="mind"><span class="ico">✧</span>الخرائط الذهنية</button>
-    <button data-view="quiz"><span class="ico">☑</span>الاختبارات</button>
-    <button data-view="progress"><span class="ico">▥</span>تقدمي</button>
-  </nav>
-  <div class="side-note">🌷 ادرسي بهدوء، خطوة صغيرة كل يوم تصنع فرقاً كبيراً.</div>
-</aside>
-<main class="main">
-  <header class="topbar"><div><div class="eyebrow">مساحة تعلمك الخاصة</div><h2 id="pageTitle">أهلاً بك في سَهِّل</h2></div><div class="avatar">س</div></header>
-
-  <section id="home" class="view active">
-    <div class="hero"><div><div class="eyebrow" style="color:#f1dff5">افهمي • طبّقي • أتقني</div><h3>كل مادة إلها طريقة سهلة 🌸</h3><p>ارفعي كتابك بصيغة PDF، واستخرجي نصه، ثم رتّبي دراستك إلى شرح ومفاهيم وأمثلة واختبارات. ابدئي من حيث أنتِ.</p><div class="actions"><button class="btn light" onclick="showView('library')">＋ أضيفي كتاباً</button><button class="btn" style="background:#ffffff25;color:#fff;border:1px solid #ffffff55" onclick="showView('lesson')">ابدئي المراجعة</button></div></div><div class="hero-mark">✿</div></div>
-    <div class="section-head"><h3>مسارات الدراسة</h3><span class="muted">كل ما تحتاجينه في مكان واحد</span></div>
-    <div class="grid">
-      <div class="card feature"><div class="symbol">📚</div><h4>شرح المادة</h4><p>قسّمي المحتوى إلى موضوعات، واكتبي شرحاً مبسطاً لكل جزء.</p></div>
-      <div class="card feature"><div class="symbol">🧠</div><h4>خرائط ذهنية</h4><p>حوّلي المفاهيم إلى فروع مترابطة تسهّل المراجعة.</p></div>
-      <div class="card feature"><div class="symbol">📝</div><h4>اختبارات متنوعة</h4><p>اختيار من متعدد، صح وخطأ، وأسئلة قصيرة.</p></div>
-    </div>
-    <div class="section-head"><h3>ابدئي بكتابك الأول</h3></div>
-    <div class="card"><p class="muted">حمّلي ملف PDF من جهازك. تتم قراءة النص داخل المتصفح ولا يُرسل إلى أي خادم في هذه النسخة التجريبية.</p><button class="btn primary" onclick="showView('library')">رفع ملف PDF</button></div>
-  </section>
-
-  <section id="library" class="view">
-    <div class="section-head"><h3>مكتبتي الدراسية</h3><span class="muted">ملفاتك على هذا الجهاز</span></div>
-    <div class="upload">
-      <div class="big">📄</div><h3>أضيفي كتاب PDF</h3><p>اختاري ملفاً من الهاتف أو الكمبيوتر لاستخراج النص وبدء تنظيمه.</p>
-      <input id="pdfFile" type="file" accept="application/pdf" hidden>
-      <button class="btn primary" onclick="document.getElementById('pdfFile').click()">اختيار ملف PDF</button>
-      <div id="fileStatus" class="file-meta"></div>
-    </div>
-    <div class="section-head"><h3>المحتوى المستخرج</h3></div>
-    <div class="card"><div id="extractStatus" class="empty">لم يتم رفع كتاب بعد.</div><div class="field"><label for="rawText">النص المستخرج (يمكنك تعديله أو لصق نص إضافي)</label><textarea id="rawText" placeholder="سيظهر نص الكتاب هنا بعد رفع ملف PDF..."></textarea></div><button class="btn ghost" id="saveText">حفظ المحتوى في هذه الجلسة</button></div>
-    <p class="small">ملاحظة: ملفات PDF المصوّرة التي لا تحتوي على نص قابل للتحديد تحتاج إلى OCR لتحويل الصور إلى نص.</p>
-  </section>
-
-  <section id="lesson" class="view">
-    <div class="section-head"><h3>شرح المادة ومراجعتها</h3><span class="muted">من الصفر إلى الاستعداد للامتحان</span></div>
-    <div class="study-layout">
-      <div class="content-box">
-        <h3>مساحة الشرح</h3>
-        <div id="lessonOutput"><div class="empty">ارفعي كتابك أولاً، ثم اختاري فقرة من النص وضعيها هنا لتجهيز شرحها.</div></div>
-        <div class="field"><label for="topicText">النص أو الموضوع المراد شرحه</label><textarea id="topicText" placeholder="الصقي فقرة من كتابك هنا..."></textarea></div>
-        <div class="field"><label for="explainStyle">أسلوب الشرح</label><select id="explainStyle"><option>شرح تفصيلي من الصفر</option><option>مراجعة امتحانية مركزة</option><option>شرح مبسط مع أمثلة</option></select></div>
-        <button class="btn primary" id="makeLesson">جهّزي الدرس</button>
-        <p class="small">هذه النسخة ترتب محتوى الدرس محلياً. لتوليد شرح ذكي تلقائي من الكتاب يلزم ربطها بخدمة ذكاء اصطناعي ومفتاح API آمن على خادم.</p>
-      </div>
-      <div class="card"><h4>خطوات الدرس</h4><ol class="small" style="line-height:2.2"><li>الفكرة الأساسية</li><li>المصطلحات المهمة</li><li>شرح النقاط بالتدريج</li><li>مثال تطبيقي</li><li>خلاصة امتحانية</li></ol><div class="tip">لا تنتقلي إلى موضوع جديد قبل التأكد من فهم الفكرة الحالية.</div></div>
-    </div>
-  </section>
-
-  <section id="mind" class="view">
-    <div class="section-head"><h3>الخريطة الذهنية</h3><span class="muted">نموذج قابل للتعديل</span></div>
-    <div class="card">
-      <div class="field"><label>عنوان الموضوع</label><input id="mapTitle" value="موضوع الوحدة"/></div>
-      <div class="field"><label>الأفكار الرئيسية (كل فكرة في سطر)</label><textarea id="mapItems" placeholder="التعريفات&#10;الأنواع&#10;الأهمية&#10;الأمثلة"></textarea></div>
-      <button class="btn primary" id="drawMap">إنشاء الخريطة</button>
-      <div id="mindMap" class="mindmap" style="margin-top:20px"><div class="mind-root">موضوع الوحدة</div><div class="branches"><div class="branch"><b>التعريفات</b><span class="small">المفاهيم والمصطلحات</span></div><div class="branch"><b>الأنواع</b><span class="small">التقسيمات والتصنيفات</span></div><div class="branch"><b>الأهمية</b><span class="small">لماذا ندرس الموضوع؟</span></div><div class="branch"><b>الأمثلة</b><span class="small">تطبيقات عملية</span></div></div></div>
-    </div>
-  </section>
-
-  <section id="quiz" class="view">
-    <div class="section-head"><h3>الاختبارات</h3><span class="muted">اختبار كامل ثم تصحيح</span></div>
-    <div class="card">
-      <div class="field"><label>موضوع الاختبار</label><input id="quizTopic" placeholder="مثلاً: الوحدة الأولى"/></div>
-      <p class="muted">أضيفي أسئلتك وإجاباتها الصحيحة لإنشاء اختبار تجريبي. يمكنك إضافة أسئلة من محتوى كتابك.</p>
-      <div class="field"><label>السؤال</label><input id="qText" placeholder="اكتبي السؤال هنا"/></div>
-      <div class="field"><label>الخيار الأول</label><input id="opt1" placeholder="الخيار الأول"/></div>
-      <div class="field"><label>الخيار الثاني</label><input id="opt2" placeholder="الخيار الثاني"/></div>
-      <div class="field"><label>الخيار الثالث</label><input id="opt3" placeholder="الخيار الثالث"/></div>
-      <div class="field"><label>الإجابة الصحيحة</label><select id="correct"><option value="0">الخيار الأول</option><option value="1">الخيار الثاني</option><option value="2">الخيار الثالث</option></select></div>
-      <button class="btn ghost" id="addQuestion">＋ إضافة السؤال</button>
-      <div id="questionCount" class="small" style="margin:12px 0">لا توجد أسئلة مضافة.</div>
-      <button class="btn primary" id="startQuiz" disabled>ابدئي الاختبار</button>
-    </div>
-    <div id="quizArea" class="card" style="display:none;margin-top:16px"></div>
-  </section>
-
-  <section id="progress" class="view">
-    <div class="section-head"><h3>تقدمي الدراسي</h3><span class="muted">إحصاءات هذه الجلسة</span></div>
-    <div class="grid">
-      <div class="card"><div class="muted">الكتب المضافة</div><h2 id="statBooks">0</h2></div>
-      <div class="card"><div class="muted">أسئلة الاختبار</div><h2 id="statQuestions">0</h2></div>
-      <div class="card"><div class="muted">آخر نتيجة</div><h2 id="statScore">—</h2></div>
-    </div>
-    <div class="card" style="margin-top:15px"><h4>تذكيرك اليومي</h4><p class="muted">راجعي المفاهيم التي أخطأتِ فيها، ثم أعيدي اختبار نفسك بعد فترة قصيرة.</p><div class="progress"><span id="progressBar"></span></div></div>
-  </section>
-  <div class="footer">سَهِّل © مساحة تعلم هادئة • النسخة الأولية 1.0</div>
-</main>
-</div>
+:root{--p:#76518d;--l:#f4edf7;--ink:#34283c;--muted:#82768a;--line:#eadfeb}*{box-sizing:border-box}body{margin:0;background:#fbf8fc;color:var(--ink);font-family:Cairo,sans-serif}.app{max-width:1000px;margin:auto;padding:20px}.hero,.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}.hero{background:linear-gradient(115deg,#76518d,#a77eb5);color:white}.hero h1{margin:0}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav button,.btn{border:0;border-radius:10px;padding:10px 15px;background:var(--l);color:var(--p);font:inherit;font-weight:800;cursor:pointer}.btn.primary,.nav button.active{background:var(--p);color:white}.view{display:none}.view.active{display:block}textarea,select,input[type=file]{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:7px 0}textarea{min-height:150px;line-height:1.8}.status{padding:10px;background:var(--l);border-radius:10px;margin:10px 0;white-space:pre-wrap}.error{background:#fff0f2;color:#a23f58}.success{background:#eff8f2;color:#347452}.question{padding:14px 0;border-bottom:1px solid var(--line)}.option{display:block;padding:9px;background:#fcf9fd;border:1px solid var(--line);border-radius:9px;margin:7px 0}.result{padding:12px;background:var(--l);border-radius:10px;margin:9px 0;line-height:1.8}.result.good{background:#eff8f2}.result.bad{background:#fff0f2}.muted{color:var(--muted);font-size:13px}#lessonOutput{white-space:pre-wrap;line-height:2}button:disabled{opacity:.5}@media(max-width:600px){.app{padding:12px}.nav button{flex:1;font-size:12px}}
+</style></head><body><div class="app">
+<header class="hero"><h1>سَهِّل 🌸</h1><p>رفيقك الذكي للدراسة — ارفعي كتابك، اطلبي الشرح، واختبري فهمك.</p></header>
+<nav class="nav"><button class="active" data-view="home">الرئيسية</button><button data-view="library">مكتبتي</button><button data-view="lesson">شرح المادة</button><button data-view="quiz">الاختبارات</button></nav>
+<section id="home" class="view active"><div class="card"><h2>أهلاً بك في سهّل</h2><p>ارفعي كتاب PDF أولاً، ثم أنشئي شرحاً تفصيلياً أو اختباراً من محتواه.</p><button class="btn primary" onclick="showView('library')">إضافة كتاب</button></div><div class="card"><b>ماذا يقدم سهّل؟</b><p>📚 شرح من الصفر • 📝 اختبارات من الكتاب • ✅ تصحيح ونتيجة مع تفسير.</p></div></section>
+<section id="library" class="view"><div class="card"><h2>مكتبتي الدراسية</h2><p class="muted">اختاري ملف PDF. سيُستخرج النص في المتصفح.</p><input id="pdfFile" type="file" accept="application/pdf"><div id="fileStatus" class="status">لم يتم اختيار كتاب بعد.</div><label>النص المستخرج (يمكنك تعديله أو لصق النص يدوياً)</label><textarea id="rawText" placeholder="سيظهر نص الكتاب هنا..."></textarea><button class="btn" id="saveText">اعتماد النص</button><div id="textStatus" class="muted"></div></div></section>
+<section id="lesson" class="view"><div class="card"><h2>شرح المادة</h2><p class="muted">إذا لم تضعي نصاً هنا، سيستخدم سهّل النص المستخرج من الكتاب.</p><label>النص أو الجزء المراد شرحه</label><textarea id="topicText" placeholder="الصقي فقرة من الكتاب، أو اتركيه فارغاً لاستخدام نص المكتبة."></textarea><label>أسلوب الشرح</label><select id="explainStyle"><option>شرح تفصيلي من الصفر</option><option>مراجعة امتحانية مركزة</option><option>شرح مبسط مع أمثلة</option></select><button class="btn primary" id="makeLesson">✨ اشرحي لي الدرس</button><div id="lessonStatus" class="status" hidden></div><div id="lessonOutput" class="card" hidden></div></div></section>
+<section id="quiz" class="view"><div class="card"><h2>اختبار من الكتاب</h2><label>عدد الأسئلة</label><select id="quizCount"><option value="5">5 أسئلة</option><option value="10" selected>10 أسئلة</option><option value="15">15 سؤالاً</option><option value="20">20 سؤالاً</option><option value="30">30 سؤالاً</option></select><label>المستوى</label><select id="quizLevel"><option>متنوع</option><option>سهل</option><option>متوسط</option><option>صعب</option><option>مستوى امتحان جامعي</option></select><button class="btn primary" id="makeQuiz">📝 أنشئي الاختبار من الكتاب</button><div id="quizStatus" class="status" hidden></div><div id="quizArea" hidden></div></div></section>
+<p class="muted" style="text-align:center;margin:30px">سَهِّل © رفيقك الذكي للدراسة</p></div>
 <script>
-if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";}
-let extracted="", questions=[], current=0, answers=[], lastScore=null, books=0;
-const titles={home:"أهلاً بك في سَهِّل",library:"مكتبتي الدراسية",lesson:"شرح المادة",mind:"الخرائط الذهنية",quiz:"الاختبارات",progress:"تقدمي الدراسي"};
-function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id));document.getElementById("pageTitle").textContent=titles[id];if(id==="progress")updateStats();window.scrollTo({top:0,behavior:"smooth"});}
-document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.view)));
-document.getElementById("pdfFile").addEventListener("change",async e=>{
- const file=e.target.files[0];if(!file)return;
- const status=document.getElementById("fileStatus");status.className="file-meta show";status.textContent="جارٍ قراءة الملف...";
- if(!window.pdfjsLib){status.textContent="تعذر تحميل قارئ PDF. تحققي من اتصال الإنترنت ثم أعيدي المحاولة.";return;}
- try{const data=await file.arrayBuffer();const pdf=await pdfjsLib.getDocument({data}).promise;let text="";
- for(let p=1;p<=pdf.numPages;p++){const page=await pdf.getPage(p);const c=await page.getTextContent();text+=`\n\n--- الصفحة ${p} ---\n`+c.items.map(x=>x.str).join(" ");}
- extracted=text;document.getElementById("rawText").value=text;books=1;
- status.textContent=`تمت قراءة: ${file.name} • ${pdf.numPages} صفحة`;
- document.getElementById("extractStatus").textContent=text.trim()?`تم استخراج النص من ${pdf.numPages} صفحة.`:"لم يُعثر على نص قابل للاستخراج. قد يكون الملف مصوراً ويحتاج OCR.";
- updateStats();
- }catch(err){status.textContent="تعذرت قراءة الملف. تأكدي أنه PDF سليم وغير محمي بكلمة مرور.";}
-});
-document.getElementById("saveText").onclick=()=>{extracted=document.getElementById("rawText").value;document.getElementById("extractStatus").textContent=`تم حفظ ${extracted.length} حرفاً في هذه الجلسة.`;};
-document.getElementById("makeLesson").onclick=()=>{
- const t=document.getElementById("topicText").value.trim();const style=document.getElementById("explainStyle").value;
- const out=document.getElementById("lessonOutput");if(!t){out.innerHTML='<div class="empty">أضيفي نص الموضوع أولاً.</div>';return;}
- const chunks=t.split(/[.!؟؛\n]/).map(x=>x.trim()).filter(Boolean);
- out.innerHTML=`<h3>${escapeHtml(style)}</h3><div class="tip"><b>الفكرة العامة:</b><br>${escapeHtml(chunks[0]||t)}</div><h4>النقاط الواردة في النص</h4><ol>${chunks.map(x=>`<li>${escapeHtml(x)}</li>`).join("")}</ol><h4>طريقة المراجعة</h4><p>حددي المصطلحات، ثم اربطي كل فكرة بمثال من المحاضرة أو الكتاب. حاولي إعادة شرح الفكرة بكلماتك.</p><div class="tip">تنبيه: هذا تنظيم أولي للنص وليس شرحاً مولداً بالذكاء الاصطناعي. يمكن ربط التطبيق لاحقاً بنموذج لغوي ليشرح كل فقرة ويولد أمثلة وأسئلة من المصدر.</div>`;
-};
-document.getElementById("drawMap").onclick=()=>{
- const title=document.getElementById("mapTitle").value.trim()||"موضوع الوحدة";const items=document.getElementById("mapItems").value.split("\n").map(x=>x.trim()).filter(Boolean);
- document.getElementById("mindMap").innerHTML=`<div class="mind-root">${escapeHtml(title)}</div><div class="branches">${(items.length?items:["الفكرة الرئيسية","التعريفات","الأنواع","الأمثلة"]).map((x,i)=>`<div class="branch"><b>${escapeHtml(x)}</b><span class="small">${["المفهوم الأساسي","النقاط والتفاصيل","التقسيمات المرتبطة","التطبيقات والملاحظات"][i%4]}</span></div>`).join("")}</div>`;
-};
-document.getElementById("addQuestion").onclick=()=>{
- const q=document.getElementById("qText").value.trim(), opts=[1,2,3].map(i=>document.getElementById("opt"+i).value.trim()), correct=+document.getElementById("correct").value;
- if(!q||opts.some(x=>!x)){alert("أكملي السؤال والخيارات الثلاثة.");return;}
- questions.push({q,opts,correct});["qText","opt1","opt2","opt3"].forEach(id=>document.getElementById(id).value="");
- document.getElementById("questionCount").textContent=`تمت إضافة ${questions.length} أسئلة.`;document.getElementById("startQuiz").disabled=false;updateStats();
-};
-document.getElementById("startQuiz").onclick=()=>{current=0;answers=[];renderQuestion();};
-function renderQuestion(){const area=document.getElementById("quizArea");area.style.display="block";const q=questions[current];area.innerHTML=`<div class="muted">السؤال ${current+1} من ${questions.length}</div><div class="progress" style="margin:10px 0 20px"><span style="width:${current/questions.length*100}%"></span></div><h3>${escapeHtml(q.q)}</h3>${q.opts.map((o,i)=>`<button class="quiz-option" data-opt="${i}">${["أ","ب","ج"][i]}. ${escapeHtml(o)}</button>`).join("")}<button id="nextQ" class="btn primary" disabled>${current===questions.length-1?"إنهاء الاختبار":"السؤال التالي"}</button>`;
- let chosen=null;area.querySelectorAll("[data-opt]").forEach(b=>b.onclick=()=>{chosen=+b.dataset.opt;area.querySelectorAll("[data-opt]").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");document.getElementById("nextQ").disabled=false;});
- document.getElementById("nextQ").onclick=()=>{answers.push(chosen);if(current<questions.length-1){current++;renderQuestion();}else{showResults();}};
-}
-function showResults(){const score=answers.reduce((s,a,i)=>s+(a===questions[i].correct?1:0),0);lastScore=Math.round(score/questions.length*100);const area=document.getElementById("quizArea");area.innerHTML=`<h3>نتيجتك: ${score} من ${questions.length} (${lastScore}%)</h3>${questions.map((q,i)=>`<div class="tip"><b>${i+1}. ${escapeHtml(q.q)}</b><br>إجابتك: ${escapeHtml(q.opts[answers[i]])}<br><span style="color:${answers[i]===q.correct?'#39845f':'#b34e68'}">الإجابة الصحيحة: ${escapeHtml(q.opts[q.correct])} — ${answers[i]===q.correct?'إجابة صحيحة':'تحتاج مراجعة'}</span></div>`).join("")}<button class="btn ghost" onclick="current=0;answers=[];renderQuestion()">إعادة الاختبار</button>`;updateStats();}
-function updateStats(){document.getElementById("statBooks").textContent=books;document.getElementById("statQuestions").textContent=questions.length;document.getElementById("statScore").textContent=lastScore===null?"—":lastScore+"%";document.getElementById("progressBar").style.width=(lastScore||0)+"%";}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-</script>
-</body></html>
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+let bookText="",quizQuestions=[];
+const titles={home:"الرئيسية",library:"مكتبتي",lesson:"شرح المادة",quiz:"الاختبارات"};
+function showView(id){document.querySelectorAll(".view").forEach(x=>x.classList.toggle("active",x.id===id));document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.view===id));}
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>showView(b.dataset.view));
+function status(id,msg,kind=""){let e=document.getElementById(id);e.hidden=false;e.className="status "+kind;e.textContent=msg;}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+document.getElementById("pdfFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;status("fileStatus","جارٍ قراءة الكتاب...");try{if(!window.pdfjsLib)throw Error("تعذر تحميل قارئ PDF.");let pdf=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise,t="";for(let i=1;i<=pdf.numPages;i++){let p=await pdf.getPage(i),c=await p.getTextContent();t+="\n\n--- الصفحة "+i+" ---\n"+c.items.map(x=>x.str).join(" ");}bookText=t.trim();document.getElementById("rawText").value=bookText;status("fileStatus",bookText?`تم استخراج النص من ${pdf.numPages} صفحة.`:"لم يتم العثور على نص قابل للاستخراج؛ قد يكون الملف مصوراً.",bookText?"success":"error");}catch(err){status("fileStatus",err.message,"error");}};
+document.getElementById("saveText").onclick=()=>{bookText=document.getElementById("rawText").value.trim();document.getElementById("textStatus").textContent=bookText?`تم اعتماد ${bookText.length} حرفاً.`:"لا يوجد نص بعد.";};
+function getText(){let t=document.getElementById("rawText").value.trim();if(t)bookText=t;return bookText;}
+document.getElementById("makeLesson").onclick=async()=>{let t=document.getElementById("topicText").value.trim()||getText(),b=document.getElementById("makeLesson");if(!t)return status("lessonStatus","ارفعي كتاباً أو الصقي نص الدرس أولاً.","error");if(t.length>30000)return status("lessonStatus","اختاري جزءاً أقصر من الكتاب (حتى 30 ألف حرف).","error");b.disabled=true;b.textContent="جارٍ إعداد الشرح...";status("lessonStatus","يتصل سهّل بالذكاء الاصطناعي...");try{let r=await fetch("/api/explain",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:t,style:document.getElementById("explainStyle").value})}),d=await r.json();if(!r.ok)throw Error(d.error||"تعذر إنشاء الشرح.");let o=document.getElementById("lessonOutput");o.hidden=false;o.textContent=d.result;status("lessonStatus","تم إنشاء الشرح بنجاح.","success");}catch(e){status("lessonStatus",e.message+" إذا كانت أول زيارة، انتظري قليلاً ثم أعيدي المحاولة.","error");}finally{b.disabled=false;b.textContent="✨ اشرحي لي الدرس";}};
+document.getElementById("makeQuiz").onclick=async()=>{let t=getText(),b=document.getElementById("makeQuiz");if(!t)return status("quizStatus","ارفعي كتاباً أو الصقي نص الدرس أولاً.","error");if(t.length>30000)return status("quizStatus","اختاري جزءاً أقصر من الكتاب (حتى 30 ألف حرف).","error");b.disabled=true;b.textContent="جارٍ إنشاء الأسئلة...";status("quizStatus","يُنشئ سهّل الاختبار من الكتاب...");try{let r=await fetch("/api/quiz",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:t,count:Number(document.getElementById("quizCount").value),level:document.getElementById("quizLevel").value})}),d=await r.json();if(!r.ok)throw Error(d.error||"تعذر إنشاء الاختبار.");quizQuestions=d.questions;renderQuiz();status("quizStatus",`تم إنشاء ${quizQuestions.length} سؤالاً. أجيبي عنها ثم صححي الاختبار.`,"success");}catch(e){status("quizStatus",e.message+" إذا كانت أول زيارة، انتظري قليلاً ثم أعيدي المحاولة.","error");}finally{b.disabled=false;b.textContent="📝 أنشئي الاختبار من الكتاب";}};
+function renderQuiz(){let a=document.getElementById("quizArea");a.hidden=false;a.innerHTML=quizQuestions.map((q,i)=>`<div class="question"><b>${i+1}. ${esc(q.q)}</b>${q.opts.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}"> ${["أ","ب","ج","د"][j]}. ${esc(o)}</label>`).join("")}</div>`).join("")+'<button class="btn primary" id="gradeQuiz">تصحيح الاختبار وإظهار النتيجة</button><div id="quizResult"></div>';document.getElementById("gradeQuiz").onclick=gradeQuiz;}
+function gradeQuiz(){let score=0,html=quizQuestions.map((q,i)=>{let x=document.querySelector(`input[name="q${i}"]:checked`),v=x?+x.value:-1,ok=v===q.correct;if(ok)score++;return `<div class="result ${ok?"good":"bad"}"><b>${i+1}. ${esc(q.q)}</b><br>إجابتك: ${v<0?"لم تجيبي":esc(q.opts[v])}<br>الصحيحة: ${esc(q.opts[q.correct])}<br>${esc(q.explanation||"")}</div>`;});document.getElementById("quizResult").innerHTML=`<div class="card"><h3>نتيجتك: ${score} من ${quizQuestions.length} (${Math.round(score/quizQuestions.length*100)}%)</h3>${html.join("")}<button class="btn" onclick="renderQuiz()">إعادة الاختبار</button></div>`;}
+</script></body></html>
